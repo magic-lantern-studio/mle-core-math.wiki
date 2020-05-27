@@ -1,1 +1,1 @@
-Documentation for the Magic Lantern Math Library Java API can be found on the [project web site](https://magic-lantern-studio.github.io/doc/java/com.wizzer.mle.math/index.html).
+Documentation for the Magic Lantern Math Library Java API can be found on the [github project web site](https://magic-lantern-studio.github.io/doc/java/com.wizzer.mle.math/index.html).
