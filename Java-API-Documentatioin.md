@@ -1,0 +1,1 @@
+Documentation for the Magic Lantern mlmath Java API can be found on the [project web site](https://magic-lantern-studio.github.io/doc/java/com.wizzer.mle.math/index.html).
