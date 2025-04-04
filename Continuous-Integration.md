@@ -7,7 +7,7 @@ https://ci.appveyor.com/project/WizzerWorks/mle-core-math
 Package deployments of **mlmath.zip** will be staged at https://github.com/magic-lantern-studio/mle-ci/releases. Currently, all releases are deployed as _Draft_ releases.
 
 The history of deployments can be found at
-  * Ubuntu 22.04 LTS Releases: https://ci.appveyor.com/project/WizzerWorks/mle-math-util/deployments
+  * Ubuntu 22.04 LTS Releases: https://ci.appveyor.com/project/WizzerWorks/mle-core-math/deployments
   * Windows 10 Releases: TBD
 
 >[!Note]
