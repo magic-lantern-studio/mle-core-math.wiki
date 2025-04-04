@@ -12,3 +12,17 @@ The history of deployments can be found at
 
 >[!Note]
 > Many of these historical package deployments are obsolete. So, you will not be able to find packages in the **mle_ci** repository since they have been removed.
+
+## Download Deployment
+
+To download a CI deployment from the **mle-ci** repository, you can use curl.
+
+### Linux Platform
+
+~~~~~
+curl -k -LO https://github.com/magic-lantern-studio/mle-ci/releases/download/mlmath-ubuntu2204-latest/mlmath.zip
+~~~~~
+
+### Windows Platform
+
+TBD
