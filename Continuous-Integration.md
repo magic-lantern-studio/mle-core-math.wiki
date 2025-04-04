@@ -1,3 +1,14 @@
-Appveyor is used to perform continuous integration for the mle-core-math project.
+Appveyor is used to perform continuous integration for the **mle-core-math** project.
 
 https://ci.appveyor.com/project/WizzerWorks/mle-core-math
+
+# AppVeyor Deployments
+
+Package deployments of **mlmath.zip** will be staged at https://github.com/magic-lantern-studio/mle-ci/releases. Currently, all releases are deployed as _Draft_ releases.
+
+The history of deployments can be found at
+  * Ubuntu 22.04 LTS Releases: https://ci.appveyor.com/project/WizzerWorks/mle-math-util/deployments
+  * Windows 10 Releases: TBD
+
+>[!Note]
+> Many of these historical package deployments are obsolete. So, you will not be able to find packages in the **mle_ci** repository since they have been removed.
