@@ -2,11 +2,15 @@ Welcome to the mle-core-math wiki!
 
 This wiki provides user and developer documentation for the Magic Lantern Studio math libraries. To become familiar with Magic Lantern, begin browsing at [Magic Lantern Documentation](https://github.com/magic-lantern-studio/mle-documentation/wiki/Magic-Lantern-Documentation).
 
+# Build Instructions
+
+Build instructions may be found on the [Build Environment](https://github.com/magic-lantern-studio/mle-core-math/wiki/Build-Environment) wiki page. Note that the CMake build environment is currently the preferred way to build the libraries for the Linux platform. This is because both Release and Debug versions of the libraries are now supported (where autoconf process only supported Release builds).
+
 # Magic Lantern Documentation
 
 Additional Magic Lantern Studio Organization documentation can be found on the [github project web site](https://magic-lantern-studio.github.io).
 
-## Legacy Documentation
+## Legacy Documentation [Deprecated]
 
 Legacy documentation can still be found on the SourceForge wiki at:
 
