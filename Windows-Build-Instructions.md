@@ -1,4 +1,4 @@
-The mlmath.lib Magic Lantern Utility Library may be built using Visual Studio 2022.
+The mlmath.lib Magic Lantern Math Library may be built using Visual Studio 2022.
 
 These instructions build the Core math libraries for the Magic Lantern Studio SDK and tools.
 
