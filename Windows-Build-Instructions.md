@@ -2,6 +2,12 @@ The mlmath.lib Magic Lantern Math Library may be built using Visual Studio 2022.
 
 These instructions build the Core math libraries for the Magic Lantern Studio SDK and tools.
 
+# Dependencies
+
+The following dependencies are required to build these libraries:
+
+* [Environment Variables](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-using-Microsoft-Visual-Studio#environment-variables)
+
 # Visual Studio Build Instructions
 
 These instructions build the Core math libraries for the Magic Lantern Studio tools and the Magic Lantern Rehearsal Player. 
