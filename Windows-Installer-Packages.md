@@ -26,7 +26,7 @@ This will install the mlmath library and header files in the TARGETDIR.
 
 Build the Debug package by right-clicking on the _mlmath_debug_package_ Visual Studio 2022 project and selecting **Build**.
 
-The Debug **mlmath_debug_package.msi** file will be found in the _$MLE_ROOT\Core\util\win32\build\msvc17\mlutil_debug_package\Debug_ directory.
+The Debug **mlmath_debug_package.msi** file will be found in the _$MLE_ROOT\Core\math\win32\build\msvc17\mlutil_debug_package\Debug_ directory.
 
 ## Install mlmath Debug
 
