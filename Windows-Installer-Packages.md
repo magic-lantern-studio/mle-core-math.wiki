@@ -1,11 +1,14 @@
-Two installer projects are available for generating MSI packages for the Windows platform.
+Three installer projects are available for generating MSI packages for the Windows platform.
 
-* **mlmath_package**: MSI package containing Release artifacts and header files
-* **mlmath_debug_package**: MSI package containing Debug artifacts and header files
+* **mlmath_wix_package**: WIX project used to build MSI packages for Release and Debug build artifacts
+* **mlmath_package** (Deprecated): Setup project used to build MSI package containing Release artifacts and header files
+* **mlmath_debug_package** (Deprecated): Setup project used to build MSI package containing Debug artifacts and header files
 
-These projects are included in the mlmath Visual Studio 2022 _Solution_.
+These projects are included in the _mlmath_ Visual Studio 2022 _Solution_.
 
-# Build mlmath Release Package
+# Setup Projects for MSI Packages (Deprecated)
+
+## Build mlmath Release Package (Deprecated)
 
 >[!Note]
 > Make sure to build the mlmath library first, using the **Debug** configuration target. Otherwise, the package builder will
@@ -15,7 +18,7 @@ Build the Release package by right-clicking on the _mlmath_package_ Visual Studi
 
 The Release **mlmath_package.msi** file will be found in the _%MLE_ROOT%\Core\math\win32\build\msvc17\mlumath_package\Release_ directory.
 
-## Install mlmath Release
+### Install mlmath Release Package
 
 To install the _mlmath.lib_ library, use a **cmd.exe** shell and execute the following:
 
@@ -26,7 +29,7 @@ msiexec /a "mlmath_package.msi" /qb TARGETDIR="C:\Users\marks\tmp"
 
 This will install the mlmath library and header files in the TARGETDIR.
 
-# Build mlmath Debug Package
+## Build mlmath Debug Package (Deprecated)
 
 >[!Note]
 > Make sure to build the mlmathd library first, using the **Debug** configuration target. Otherwise, the package builder will
@@ -36,7 +39,7 @@ Build the Debug package by right-clicking on the _mlmath_debug_package_ Visual S
 
 The Debug **mlmath_debug_package.msi** file will be found in the _%MLE_ROOT%\Core\math\win32\build\msvc17\mlutil_debug_package\Debug_ directory.
 
-## Install mlmath Debug
+### Install mlmath Debug
 
 To install the _mlutild.lib_ library, use a **cmd.exe** shell and execute the following:
 
