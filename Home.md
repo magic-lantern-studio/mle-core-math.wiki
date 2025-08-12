@@ -4,7 +4,12 @@ This wiki provides user and developer documentation for the Magic Lantern Studio
 
 # Build Instructions
 
-Build instructions may be found on the [Build Environment](https://github.com/magic-lantern-studio/mle-core-math/wiki/Build-Environment) wiki page. Note that the CMake build environment is currently the preferred way to build the libraries for the Linux platform. This is because both Release and Debug versions of the libraries are now supported (where autoconf process only supported Release builds).
+Build instructions may be found on the [Build Environment](https://github.com/magic-lantern-studio/mle-core-math/wiki/Build-Environment) wiki page. Note that the CMake build environment is currently the preferred way to build the libraries for the Linux platform. This is because both Release and Debug versions of the libraries are now supported (where autoconf workflow only supported Release builds).
+
+## Build Status
+  * AppVeyor CI for Ubuntu 22.04 LTS 64-bit: <img src="https://ci.appveyor.com/api/projects/status/7a9admp8k7v8828e?svg=true" alt="Project Badge">
+  * Github CI for Windows 10: [![Continuous Integration Build](https://github.com/magic-lantern-studio/mle-core-math/actions/workflows/continuous-integration-msvc17.yml/badge.svg)](https://github.com/magic-lantern-studio/mle-core-math/actions/workflows/continuous-integration-msvc17.yml)
+
 
 # Magic Lantern Documentation
 
