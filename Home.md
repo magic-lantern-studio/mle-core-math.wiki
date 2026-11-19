@@ -8,7 +8,7 @@ Build instructions may be found on the [Build Environment](https://github.com/ma
 
 ## Build Status
 
-Actions CI for Ubuntu 24.04 LTS:
+Actions CI for Ubuntu 24.04 LTS 64-bit:
 <a href="https://github.com/magic-lantern-studio/mle-core-math/actions/workflows/continuous-integration-ubuntu-24.04.yml">
   <img src="https://github.com/magic-lantern-studio/mle-core-math/actions/workflows/continuous-integration-ubuntu-24.04.yml/badge.svg" alt="Ubuntu 24.04 build">
 </a>
