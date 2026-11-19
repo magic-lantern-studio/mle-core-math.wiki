@@ -10,6 +10,7 @@ Build instructions may be found on the [Build Environment](https://github.com/ma
   * Ubuntu 24.04 LTS: <a href="https://github.com/magic-lantern-studio/mle-core-math/actions/workflows/continuous-integration-ubuntu-24.04.yml">
   <img src="https://github.com/magic-lantern-studio/mle-core-math/actions/workflows/continuous-integration-ubuntu-24.04.yml/badge.svg" alt="Ubuntu 24.04 build">
 </a>
+
   * Windows 11: <a href="https://github.com/magic-lantern-studio/mle-core-math/actions/workflows/continuous-integration-msvc17.yml">
   <img src="https://github.com/magic-lantern-studio/mle-core-math/actions/workflows/continuous-integration-msvc17.yml/badge.svg" alt="Windows build">
 </a>
