@@ -19,6 +19,13 @@ Actions CI for Visual Studio 2022:
 </a>
 
 
+# Unit Tests
+
+Unit tests for Ubuntu 24.04 LTS 64-bit:
+<a href="https://github.com/magic-lantern-studio/mle-core-math/actions/workflows/unit-tests-ubuntu-24.04.yml">
+  <img src="https://github.com/magic-lantern-studio/mle-core-math/actions/workflows/unit-tests-ubuntu-24.04.yml/badge.svg" alt="Unit Tests Ubuntu 24.04">
+</a>
+
 # Magic Lantern Documentation
 
 Additional Magic Lantern Studio Organization documentation can be found on the [github project web site](https://magic-lantern-studio.github.io).
