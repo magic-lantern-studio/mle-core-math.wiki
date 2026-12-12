@@ -32,6 +32,10 @@ See [Unit Tests](Unit-Tests) for what the tests check and how to run them.
 
 Additional Magic Lantern Studio Organization documentation can be found on the [github project web site](https://magic-lantern-studio.github.io).
 
+## API Reference
+
+The [API reference](https://magic-lantern-studio.github.io/mle-core-math/) describes the public headers of libmlmath. It is also available as Unix manual pages.
+
 ## Legacy Documentation [Deprecated]
 
 Legacy documentation can still be found on the SourceForge wiki at:
